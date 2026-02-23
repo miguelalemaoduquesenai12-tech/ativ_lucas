@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <form id="form-incricao">
+        <label>Nome:</label>
+        <input type="text" id="nome">
+        <br>
+        <label>idade:</label>
+        <input type="number" id="idade">
+        <br>
+        <label>Nivel de experiência (1 a 10):</label>
+        <input type="number" id="nivel">
+
+        <button type="button" onclick="validar()">validar</button>
+    </form>
+    <p id="mensagem" ></p>
+    <!--Desafio_1-->
+    <h1>Validador de Senha</h1>
+
+    <form id="validador_de_senha">  
+        <label>Senha</label>
+        <input type="password" id="senha">
+    <br>
+     <label>Confirma senha</label>
+        <input type="password" id="confima_senha">
+    <br>
+        <button onclick="validarSenha()">Validar Senha</button>
+    <p id="resultadoSenha"></p>
+    </form>
+    <!--Desafio_2-->
+    <h2>Promoção</h2>
+    <input type="number" id="idadeDesconto" placeholder="Digite sua idade">
+    <label>
+        <input type="checkbox" id="estudante"> Sou estudante
+    </label>
+    <br>
+        <button onclick="verificarDesconto()">Verificar Desconto</button>
+    <p id="resultadoDesconto"></p>  
+    <h2>Bloqueio do Sistema</h2>
+    <input type="text" id="nome">
+    <input type="number" id="idadeSistema" placeholder="Digite sua idade">
+        <button onclick="validarSistema()">Validar Sistema</button>
+        <p id="resultadoSistema"></p>
+
+    <script src="/script/index.js"></script>
+</body>
+</html> 
